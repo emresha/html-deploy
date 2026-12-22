@@ -507,6 +507,7 @@ fieldset.field {
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
+  margin-top: 16px;
 }
 
 .form-message {

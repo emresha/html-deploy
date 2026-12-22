@@ -266,15 +266,15 @@ addForm.addEventListener('submit', function (event) {
   addDescription.value = '';
   addImage.value = '';
   addSubmit.disabled = true;
-  showAddMessage('Проект «' + project.title + '» добавлен в портфолио', 'success');
+  showAddMessage('Проект "' + project.title + '" добавлен в портфолио', 'success');
 });
 
 function openModal(card) {
   modalCard = card;
   modalImage.setAttribute('src', card.dataset.image);
-  modalImage.setAttribute('alt', 'Скриншот проекта «' + card.dataset.title + '»');
+  modalImage.setAttribute('alt', 'Скриншот проекта "' + card.dataset.title + '"');
   modalTitle.textContent = card.dataset.title;
-  modalMeta.textContent = card.dataset.type + ' · ' + card.dataset.year;
+  modalMeta.textContent = card.dataset.type + ' / ' + card.dataset.year;
   modalDescription.textContent = card.dataset.description;
   modal.classList.remove('hidden');
 }

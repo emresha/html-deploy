@@ -1,8 +1,8 @@
-# Сайт-портфолио — практика №12
+# Сайт-портфолио - практика №12
 
-Итоговый проект по дисциплине «Вёрстка WEB-страниц». Вариант 1 — сайт-портфолио.
+Итоговый проект по дисциплине "Вёрстка WEB-страниц". Вариант 1 - сайт-портфолио.
 
-Демирел Эмре Алперович, группа БПИ-24-РП-1, Москва.
+Демирел Эмре Алперович, группа БПИ-24-РП-1, Москва
 
 ## Структура
 
@@ -13,9 +13,6 @@ css/style.min.css     минифицированные стили, их подк
 js/script.js          исходный скрипт
 js/script.min.js      минифицированный скрипт, его подключает index.html
 assets/images/        изображения в WebP, favicon
-figma/                макет в SVG для импорта в Figma
-screenshots/          скриншоты для паспорта проекта
-specification.txt     техническая спецификация макета
 PASSPORT.docx         паспорт проекта
 ```
 
@@ -30,18 +27,14 @@ PASSPORT.docx         паспорт проекта
 
 ## Запуск
 
-Открыть `index.html` в браузере или запустить локальный сервер из папки проекта:
-
-```
-python3 -m http.server 8000
-```
+Открыть `index.html` в браузере
 
 ## Публикация на GitHub Pages
 
 1. Создать новый репозиторий на GitHub без README.
 2. `git remote add origin https://github.com/USERNAME/REPO.git`
 3. `git push -u origin main`
-4. В репозитории: Settings → Pages → Source: Deploy from a branch, ветка main, папка / (root) → Save.
+4. В репозитории: Settings -> Pages -> Source: Deploy from a branch, ветка main, папка / (root) -> Save.
 5. Через одну-две минуты сайт открывается по адресу `https://USERNAME.github.io/REPO/`
 
 ## Ссылки
